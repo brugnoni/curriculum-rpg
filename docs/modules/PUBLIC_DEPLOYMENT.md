@@ -45,4 +45,4 @@ From another network and without a session, the product works at its public addr
 
 - The page and the PDF ask not to be listed, so the host must be able to send the `X-Robots-Tag` header.
 - The link's preview in chats and social networks shows the name and the profession, nothing else.
-- Page and repository become public at the same moment, with the user's approval.
+- The repository is already public, so a draft of the CV's text is public when it is pushed. The user approves the text before that.
