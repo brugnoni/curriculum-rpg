@@ -20,10 +20,16 @@ Write an ADR (`docs/adr/`) only when a decision is hard to reverse, surprising w
 
 ## This project
 
-<!--
-Fill in as it appears:
-- Modules, what each owns, and the allowed direction of imports.
-- Where state lives and who may write it.
-- External systems.
-Leave out anything a directory listing already shows.
--->
+A static site. Nothing runs on a server and nothing is stored about visitors, except the chosen language in their own browser.
+
+| Module | Owns | May use |
+|---|---|---|
+| `cv` | Every fact and text of the CV, in both languages, and its types | Nothing |
+| `art` | The drawn character and the icons of the items | Nothing |
+| `character` | The character screen: items, their detail, quests | `cv`, `art`, `language` |
+| `quick` | The quick view and its print layout | `cv`, `language` |
+| `language` | The current language and how it is chosen and remembered | Nothing |
+
+- `cv` never knows how it is shown. A fact written anywhere else is a defect.
+- The PDFs are the printed quick view. They are built, not stored in the repository.
+- External systems: the host only. See `docs/adr/`.

@@ -6,7 +6,7 @@ Documents of the first increment, phases 1 to 5, in one PR.
 
 ## Status
 
-Discover is approved. Plan is written in `docs/ROADMAP.md`, with its milestone, and waits for the user's approval.
+Discover, Plan and Specify are approved; the spec is issue 8. Design is written in that issue, `docs/ARCHITECTURE.md` and `docs/adr/`, and waits for the user's approval.
 
 ## Decisions
 
@@ -21,8 +21,8 @@ Discover is approved. Plan is written in `docs/ROADMAP.md`, with its milestone, 
 
 ## Pending
 
-1. Merge the three project modules before Specify: personal data, user interface, public deployment. Each has its ticket and PR.
-2. Ask the user, before drawing, for the character's hair and whether it wears glasses.
+1. The sketch is in the local folder `sketch/`, which Git ignores because the gate accepts no code before the stack exists. The first Build ticket reuses its drawing.
+2. Ask the user for the character's hair and whether it wears glasses.
 3. The work history comes from a private profile outside this repository. Ask the user where it is and copy only what the CV publishes.
 
 ## How to verify

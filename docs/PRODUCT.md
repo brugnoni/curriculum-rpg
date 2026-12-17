@@ -36,7 +36,7 @@ Conversations started per 10 times the link is shared.
 | It is not credible: anyone can claim a skill | No percentages. Each rarity has an example behind it |
 | It is not credible: the way it was built is unclear | Say it was built with Claude Code and show the process: tickets, reviews and tests |
 
-Still unknown: the character's hair and whether it wears glasses, where the page is hosted, and who will test the first version.
+Still unknown: the character's hair and whether it wears glasses, and who will test the first version.
 
 ## Project modules
 
