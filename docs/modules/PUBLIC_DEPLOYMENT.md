@@ -16,7 +16,7 @@ Write in an ADR how each option answers these:
 
 1. HTTPS only.
 2. Everything sent to a browser or an app is public, including its configuration. No secret goes there.
-3. Send a content security policy that allows only the sources in use, and the headers that stop content sniffing, framing by other sites and leaking the full address to other sites.
+3. On a web page, send a content security policy that allows only the sources in use, and the headers that stop content sniffing, framing by other sites and leaking the full address to other sites.
 4. Each change can be seen in a preview before it reaches the public address. A preview is not public by accident: protect it or keep it free of private facts.
 5. The domain, its renewal and the host belong to the user's accounts, not to an agent.
 6. Every third-party file (font, icon, image, sound, code) has a license that allows this use, recorded next to it.
@@ -39,8 +39,7 @@ This cannot be undone: copies may remain.
 
 ## Verify
 
-- From another network, without a session: the page loads over HTTPS, with the expected headers and no error in the console.
-- The previous version was restored once, on purpose.
+From another network and without a session, the product works at its public address over HTTPS. On a web page, it also sends the expected headers and shows no error in the console.
 
 ## This project
 
