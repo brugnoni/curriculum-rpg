@@ -8,7 +8,10 @@ Top to bottom is the order of work. One increment is in progress at a time, from
 
 | Increment | Goal | Why now | Milestone |
 |---|---|---|---|
+| 1. First public version | Whoever receives the link understands the profile, with or without the game, and can keep a PDF | Until the link exists, nothing shows whether the idea gets more replies | First public version |
 
 ## Later
 
-<!-- Ideas without order or promise, one line each. Delete those that stop making sense. -->
+- An illustration by an artist instead of the first drawing.
+- Samples of real QA work: a test plan, a bug report.
+- Changes that the first replies show are needed.

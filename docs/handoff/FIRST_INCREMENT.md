@@ -6,7 +6,7 @@ Documents of the first increment, phases 1 to 5, in one PR.
 
 ## Status
 
-Discover is written in `docs/PRODUCT.md` and waits for the user's approval. Plan has not started.
+Discover is approved. Plan is written in `docs/ROADMAP.md`, with its milestone, and waits for the user's approval.
 
 ## Decisions
 
@@ -19,10 +19,9 @@ Discover is written in `docs/PRODUCT.md` and waits for the user's approval. Plan
 
 ## Pending
 
-1. Plan: goal and milestone in `docs/ROADMAP.md`.
-2. Before Specify, write three project modules, each with its own ticket and PR: personal data, user interface, public deployment.
-3. Ask the user for the rarity of each item and what the character looks like.
-4. The work history comes from a private profile outside this repository. Ask the user where it is and copy only what the CV publishes.
+1. Merge the three project modules before Specify: personal data, user interface, public deployment. Each has its ticket and PR.
+2. Ask the user for the rarity of each item and what the character looks like.
+3. The work history comes from a private profile outside this repository. Ask the user where it is and copy only what the CV publishes.
 
 ## How to verify
 
