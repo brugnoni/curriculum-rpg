@@ -4,7 +4,14 @@ An interactive CV that looks like the character screen of a fantasy MMORPG. Weap
 
 ## Run it
 
-<!-- The commands that install, run and test it. -->
+Needs the Node.js version in `.node-version`, and `gitleaks` for the check.
+
+```sh
+npm ci
+npx playwright install chromium # once, for the tests
+npm run dev                     # open the page while you change it
+sh scripts/check                # everything CI runs
+```
 
 All rights reserved: the code and the art may be read, not reused.
 
