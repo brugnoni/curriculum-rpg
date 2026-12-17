@@ -31,7 +31,7 @@
 | deploy | `docs/CI_CD.md`, `docs/OPERATIONS.md` |
 | change stored data or respond to an incident | `docs/OPERATIONS.md` |
 | handle secrets, user input, dependencies, permissions or a vulnerability | `docs/SECURITY.md` |
-| specify, design, build or verify anything | every file in `docs/modules/` |
+| specify, design, build, verify, deploy or publish anything | every file in `docs/modules/` |
 | pick a skill for a task | `docs/SKILLS.md` |
 
 Past decisions live in `docs/adr/`. Check it before reopening one.
