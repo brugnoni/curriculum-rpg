@@ -6,7 +6,7 @@
 AGENTS.md      rules every agent loads
 GLOSSARY.md    domain language
 README.md      what it is, how to run it
-docs/          product, roadmap, process and operation documents, adr/, agents/ (skill config) and handoff/ (one file per open branch)
+docs/          product, roadmap, process and operation documents, modules/ (rules this kind of project adds), adr/, agents/ (skill config) and handoff/ (one file per open branch)
 scripts/       setup, check and other project commands
 src/           product code
 tests/         tests that exercise the built product

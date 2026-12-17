@@ -31,6 +31,7 @@ An interactive CV built with React that looks like the character screen of a fan
 | deploy | `docs/CI_CD.md`, `docs/OPERATIONS.md` |
 | change stored data or respond to an incident | `docs/OPERATIONS.md` |
 | handle secrets, user input, dependencies, permissions or a vulnerability | `docs/SECURITY.md` |
+| specify, design, build, verify, deploy or publish anything | every file in `docs/modules/` |
 | pick a skill for a task | `docs/SKILLS.md` |
 
 Past decisions live in `docs/adr/`. Check it before reopening one.
