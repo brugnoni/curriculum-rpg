@@ -6,7 +6,7 @@ Documents of the first increment, phases 1 to 5, in one PR.
 
 ## Status
 
-Discover, Plan and Specify are approved; the spec is issue 8. Design is written in that issue, `docs/ARCHITECTURE.md` and `docs/adr/`, and waits for the user's approval.
+Phases 1 to 5 are approved. The spec is issue 8 and its tickets are issues 9 to 16. Build started with issue 9, on a branch stacked on this one.
 
 ## Decisions
 
@@ -23,7 +23,7 @@ Discover, Plan and Specify are approved; the spec is issue 8. Design is written 
 ## Pending
 
 1. The sketch is in the local folder `sketch/`, which Git ignores because the gate accepts no code before the stack exists. The first Build ticket reuses its drawing.
-2. The user decides where the illustration comes from. The SVG drawing of the sketch holds its place until then.
+2. The illustration is in `sketch/character.webp`, not pushed. Issue 14 waits for the user's approval of that exact image and for the generator's terms.
 3. The work history comes from a private profile outside this repository. Ask the user where it is and copy only what the CV publishes.
 
 ## How to verify

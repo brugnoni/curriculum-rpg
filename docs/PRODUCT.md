@@ -30,13 +30,13 @@ Conversations started per 10 times the link is shared.
 | Nobody wants it: the CV format is not what limits replies | Compare replies with and without the link before investing in a second increment |
 | People cannot use it: the game idea confuses whoever does not play | Every item has a plain name; the quick view is one click away from the first screen |
 | People cannot use it: phone, keyboard or screen reader | Accessibility and mobile are acceptance criteria, not later improvements |
-| It cannot be built: the drawn character looks amateur | Judge a drawing in Design, before building. The art can be replaced without touching the rest |
+| It cannot be built: the drawn character looks amateur | Judge a drawing in Design, before building. The art can be replaced without touching the rest. Solved: the user made an illustration with an AI generator |
 | It should not exist as built: it copies World of Warcraft | Take the mood and the idea of a character screen; draw everything. No Blizzard names, logos, icons, fonts, sounds or artwork |
 | It should not exist as built: it exposes personal data | Only name, email, LinkedIn and GitHub. No phone, address or birth date. Nothing private enters this repository, which is public and can be found by search |
 | It is not credible: anyone can claim a skill | No percentages. Each rarity has an example behind it |
 | It is not credible: the way it was built is unclear | Say it was built with Claude Code and show the process: tickets, reviews and tests |
 
-Still unknown: where the character's illustration comes from, and who will test the first version.
+Still unknown: who will test the first version.
 
 ## Project modules
 
