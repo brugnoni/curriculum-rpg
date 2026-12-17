@@ -1,0 +1,38 @@
+#!/bin/sh
+# The one quality gate, called by the pre-commit hook and CI. See docs/CI_CD.md.
+set -eu
+cd "$(dirname "$0")/.."
+
+# Every file that is or could be committed: tracked, or new and not ignored.
+files() { git -c core.quotePath=false ls-files --cached --others --exclude-standard -- "$@"; }
+
+if [ "${CI:-}" != true ] && [ "$(git config core.hooksPath || true)" != .githooks ]; then
+  echo "check: warning: the pre-commit hook is inactive: run sh scripts/setup" >&2
+fi
+
+# Secrets: CI scans the whole history, a local run scans what is staged.
+if [ "${CI:-}" = true ]; then
+  gitleaks git --redact --no-banner .
+else
+  gitleaks git --staged --pre-commit --redact --no-banner .
+fi
+
+# Relative Markdown links point to files that exist.
+# shortcut: only [text](path) links without spaces, code spans included; upgrade to a link checker if docs grow.
+broken=0
+for doc in $(files '*.md'); do
+  for link in $(grep -oE '\]\([^) ]+\)' "$doc" | sed -E 's/^\]\(//; s/\)$//; s/#.*//'); do
+    case "$link" in ''|http://*|https://*|mailto:*) continue ;; esac
+    [ -e "$(dirname "$doc")/$link" ] || { echo "$doc: broken link $link" >&2; broken=1; }
+  done
+done
+[ "$broken" = 0 ]
+
+# Stack checks: replace this block with the project's commands, fastest first:
+#   format, lint, types, unit tests, static analysis, dependency audit, build, end-to-end
+# Leave out only a step the stack has no tool for, and say so in a comment here.
+# Until then, any code file fails the gate.
+if files | grep -qvE '^(\.[^/]+|\.(git[a-z]*|vscode|idea|claude)/.*|[A-Z_]+(\.md|\.txt)?|docs/.*\.md|scripts/(check|setup))$'; then
+  echo "check: stack commands are not configured: edit scripts/check" >&2
+  exit 1
+fi

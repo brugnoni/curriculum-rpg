@@ -1,0 +1,19 @@
+#!/bin/sh
+# Prepares a new copy or clone: activates the pre-commit hook and names missing tools.
+# Installs nothing. Safe to run again.
+set -eu
+cd "$(dirname "$0")/.."
+
+missing=0
+for tool in git gh gitleaks; do
+  command -v "$tool" >/dev/null || { echo "setup: missing $tool, install it and run setup again" >&2; missing=1; }
+done
+
+# Without its own .git, the setting would land in a parent repository.
+[ -e .git ] || { echo "setup: this folder is not a repository: run git init first" >&2; exit 1; }
+git config core.hooksPath .githooks
+chmod +x .githooks/pre-commit
+git add --chmod=+x .githooks/pre-commit # Windows cannot record the bit from the file
+
+[ "$missing" = 0 ]
+echo "setup: the pre-commit hook is active"
