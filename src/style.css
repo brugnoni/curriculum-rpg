@@ -1,0 +1,120 @@
+:root {
+  --stone: #17130f;
+  --panel: #241d16;
+  --panel-raised: #33281b;
+  --edge: #6b5228;
+  --gold: #e6b94d;
+  --ink: #f3e9d6;
+  --ink-soft: #cbbb9d;
+  --control: #4b1c19;
+  --space: 1.25rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--stone);
+  color: var(--ink);
+  font:
+    1rem / 1.5 "Palatino Linotype",
+    Palatino,
+    Georgia,
+    serif;
+}
+
+.window {
+  max-width: 68rem;
+  margin: var(--space) auto;
+  border: 2px solid var(--edge);
+  border-radius: 0.6rem;
+  background: var(--panel);
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space);
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space);
+  border-bottom: 1px solid var(--edge);
+  background: var(--panel-raised);
+}
+
+h1,
+h2,
+p,
+ul {
+  margin: 0;
+}
+
+h1,
+h2 {
+  color: var(--gold);
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 1.75rem;
+}
+
+h2 {
+  font-size: 1.2rem;
+}
+
+header p,
+.name {
+  color: var(--ink-soft);
+}
+
+/* Keeps its place before the button exists, so that nothing moves when it appears. */
+.actions {
+  min-width: 5.5rem;
+  min-height: 2.75rem;
+}
+
+main {
+  padding: var(--space);
+}
+
+ul {
+  display: grid;
+  gap: 0.5rem;
+  padding: 0.75rem 0 0;
+  list-style: none;
+}
+
+a {
+  display: inline-block;
+  padding: 0.25rem 0;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+
+button {
+  min-height: 2.75rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--gold);
+  border-radius: 0.4rem;
+  background: var(--control);
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
+}
+
+@media (max-width: 40rem) {
+  .window {
+    margin: 0;
+    border-width: 0;
+    border-radius: 0;
+  }
+}
