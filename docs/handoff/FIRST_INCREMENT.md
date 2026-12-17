@@ -16,13 +16,14 @@ Discover, Plan and Specify are approved; the spec is issue 8. Design is written 
 - Left out: 3D, combat, sound and user accounts.
 - The quality work is visible: automated tests, accessibility and CI. The page says it was built with Claude Code.
 - The repository is public since 2026-12-17, by the user's decision. `main` requires a PR with a green `check`.
-- The character is human, with white skin and no beard. The user left the class open.
+- The character is human, with white skin, brown hair, no beard and no glasses. The user left the class open.
+- The user wants a painted illustration with realistic proportions: full body, standing, layered clothes in muted colors. The images they showed as references belong to other artists and are never used or copied.
 - Rarities are settled and go into the spec.
 
 ## Pending
 
 1. The sketch is in the local folder `sketch/`, which Git ignores because the gate accepts no code before the stack exists. The first Build ticket reuses its drawing.
-2. Ask the user for the character's hair and whether it wears glasses.
+2. The user decides where the illustration comes from. The SVG drawing of the sketch holds its place until then.
 3. The work history comes from a private profile outside this repository. Ask the user where it is and copy only what the CV publishes.
 
 ## How to verify
