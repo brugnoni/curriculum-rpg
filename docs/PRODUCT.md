@@ -12,7 +12,7 @@ Evidence: unknown. It is an assumption that a distinctive, verifiable CV gets mo
 
 1. **Recruiter** (main). Decides in a short time whether the profile fits a vacancy. May never have played a game and may need a file to forward. Today: reads a PDF.
 2. **Technical lead.** Wants proof of how the person works. Today: asks in the interview.
-3. **Nahuel Brugnoni**, the QA engineer the CV describes. Shares the link and must be able to defend every part of it.
+3. **Nahuel Brugnoni**, the QA engineer the CV describes. Shares the link and answers for every part of it.
 
 ## Success metric
 
@@ -33,8 +33,8 @@ Conversations started per 10 times the link is shared.
 | It cannot be built: the drawn character looks amateur | Judge a drawing in Design, before building. The art can be replaced without touching the rest |
 | It should not exist as built: it copies World of Warcraft | Take the mood and the idea of a character screen; draw everything. No Blizzard names, logos, icons, fonts, sounds or artwork |
 | It should not exist as built: it exposes personal data | Only name, email, LinkedIn and GitHub. No phone, address or birth date. Nothing private enters this repository, which becomes public |
-| It overstates skills | No percentages. Nahuel sets each rarity and can give an example of it |
-| Nahuel cannot defend the code in an interview | Say it was built with Claude Code. He reviews and understands each part before it is released |
+| It is not credible: anyone can claim a skill | No percentages. Each rarity has an example behind it |
+| It is not credible: the way it was built is unclear | Say it was built with Claude Code and show the process: tickets, reviews and tests |
 
 Still unknown: the rarity of each item, what the character looks like, where the page is hosted, and who will test the first version.
 
