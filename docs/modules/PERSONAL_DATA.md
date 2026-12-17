@@ -27,8 +27,9 @@ It publishes the data of one person, the user, and stores nothing about visitors
 
 | Data | About whom | Why it is needed | Where it lives | Who sees it | Deleted when |
 |---|---|---|---|---|---|
-| Name, email, LinkedIn, GitHub | The user | To be contacted | Page and its previews, PDF, repository | Anyone, also through a search that finds the repository | The user asks |
-| Jobs, skills, certifications, languages | The user | It is the CV | Page and its previews, PDF, repository | Anyone, also through a search that finds the repository | The user asks |
+| Name, email, LinkedIn, GitHub | The user | To be contacted | Page, PDF, repository | Anyone, also through a search that finds the repository | The user asks |
+| Jobs, skills, certifications, languages | The user | It is the CV | Page, PDF, repository | Anyone, also through a search that finds the repository | The user asks |
+| Looks: the illustration and its description | The user | It is the character | Page, repository | Anyone, also through a search that finds the repository | The user asks |
 | IP address of visitors | Visitors | The host needs it to answer | The host's own logs | The host | The host decides |
 
 Never published: phone, address, birth date, salary, references, client names or internal details of an employer.
