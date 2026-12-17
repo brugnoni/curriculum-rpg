@@ -32,11 +32,11 @@ Conversations started per 10 times the link is shared.
 | People cannot use it: phone, keyboard or screen reader | Accessibility and mobile are acceptance criteria, not later improvements |
 | It cannot be built: the drawn character looks amateur | Judge a drawing in Design, before building. The art can be replaced without touching the rest |
 | It should not exist as built: it copies World of Warcraft | Take the mood and the idea of a character screen; draw everything. No Blizzard names, logos, icons, fonts, sounds or artwork |
-| It should not exist as built: it exposes personal data | Only name, email, LinkedIn and GitHub. No phone, address or birth date. Nothing private enters this repository, which becomes public |
+| It should not exist as built: it exposes personal data | Only name, email, LinkedIn and GitHub. No phone, address or birth date. Nothing private enters this repository, which is public and can be found by search |
 | It is not credible: anyone can claim a skill | No percentages. Each rarity has an example behind it |
 | It is not credible: the way it was built is unclear | Say it was built with Claude Code and show the process: tickets, reviews and tests |
 
-Still unknown: the rarity of each item, what the character looks like, where the page is hosted, and who will test the first version.
+Still unknown: the character's hair and whether it wears glasses, where the page is hosted, and who will test the first version.
 
 ## Project modules
 
@@ -47,6 +47,6 @@ A project module is an extra set of rules that only some projects need. Answer e
 | Does it store or process personal data? | Yes: it publishes Nahuel's name, contact and work history. Nothing from visitors | Personal data |
 | Does it take or move money? | No | Payments |
 | Does it have a user interface? | Yes | User interface |
-| Can people outside the project reach it? | Yes: anyone with the link. Search engines are asked not to list it | Public deployment |
+| Can people outside the project reach it? | Yes: anyone with the link. Search engines are asked not to list the page; this repository can be found | Public deployment |
 
 When the foundation does not have a needed module yet, write it before Specify, with its own ticket and PR, so the spec can follow it. Bring the finished module back to the foundation.

@@ -1,6 +1,6 @@
 # Project rules
 
-An interactive CV built with React that looks like the character screen of a fantasy MMORPG: weapons, armor and quests are the skills and experience of a QA engineer. It is for recruiters first and technical leads second. This repository becomes public: keep private facts out of files, issues, PRs and commits.
+An interactive CV built with React that looks like the character screen of a fantasy MMORPG: weapons, armor and quests are the skills and experience of a QA engineer. It is for recruiters first and technical leads second. This repository is public: keep private facts out of files, issues, PRs and commits.
 
 ## Always
 

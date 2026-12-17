@@ -6,4 +6,6 @@ An interactive CV that looks like the character screen of a fantasy MMORPG. Weap
 
 <!-- The commands that install, run and test it. -->
 
+All rights reserved: the code and the art may be read, not reused.
+
 Work rules are in `AGENTS.md`. Run `sh scripts/setup` once after cloning.
