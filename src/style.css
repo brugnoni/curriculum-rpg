@@ -71,6 +71,12 @@ header p,
   color: var(--ink-soft);
 }
 
+/* Keeps its place before the button exists, so that nothing moves when it appears. */
+.actions {
+  min-width: 5.5rem;
+  min-height: 2.75rem;
+}
+
 main {
   padding: var(--space);
 }

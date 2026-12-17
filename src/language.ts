@@ -7,7 +7,7 @@ const storageKey = "language";
 
 const isLanguage = (value: unknown): value is Language => value === "es" || value === "en";
 
-/** The language chosen before, else the first one of the browser that the page speaks, else English. */
+/** The language chosen before, else the first of the browser's languages that the page speaks, else English. */
 export function currentLanguage(): Language {
   const candidates = [remembered(), ...navigator.languages.map((tag) => tag.split("-")[0])];
   return candidates.find(isLanguage) ?? "en";

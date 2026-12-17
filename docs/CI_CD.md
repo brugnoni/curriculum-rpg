@@ -2,13 +2,13 @@
 
 ## One gate
 
-`scripts/check` is the only definition of "passing". The pre-commit hook and CI both call it, so a check added there applies everywhere. Its stack block lists the steps a project fills in, fastest first.
+`scripts/check` is the only definition of "passing". The pre-commit hook and CI both call it, so a check added there applies everywhere. Its steps run fastest first.
 
 Git never activates a hook by itself. Run `sh scripts/setup` once in every new copy or clone; `check` warns while the hook is inactive, and CI runs the gate either way.
 
 What static analysis and the dependency audit must reject is in `SECURITY.md`.
 
-It scans for secrets with `gitleaks` (staged changes on a local run, the whole history in CI; installed in both) and checks relative Markdown links. It sees new files before they are added to Git, except ignored ones; the local secret scan covers what is staged. Its stack block fails while the repository holds code and the block is not configured: an unconfigured gate never reports success for work it did not do.
+It scans for secrets with `gitleaks` (staged changes on a local run, the whole history in CI; installed in both) and checks relative Markdown links. It sees new files before they are added to Git, except ignored ones; the local secret scan covers what is staged.
 
 When a full run takes more than about 30 seconds, give it a `fast` mode (secrets, links, format, lint, types, unit tests): the hook runs `sh scripts/check fast` and CI runs the full check.
 
@@ -17,7 +17,7 @@ When a full run takes more than about 30 seconds, give it a `fast` mode (secrets
 - Runs on every PR and on `main`. A red `main` is fixed or reverted before anything else.
 - Installs from the lockfile, on a pinned runtime version.
 - Pins third-party actions and tools to a commit SHA or checksum, and grants the least permissions per job.
-- Dependabot keeps action pins current. Tools installed by URL and checksum (gitleaks in `ci.yml`) are bumped by hand at each foundation release. Add the stack's ecosystem to `.github/dependabot.yml` when it is chosen, next to its toolchain setup in `.github/workflows/ci.yml`.
+- Dependabot keeps action pins current. Tools installed by URL and checksum (gitleaks in `ci.yml`) are bumped by hand at each foundation release.
 - Make the `check` job required on `main` when the GitHub plan allows it. GitHub Free cannot enforce this on private repositories; the merge rule in `AGENTS.md` holds either way.
 
 ## CD

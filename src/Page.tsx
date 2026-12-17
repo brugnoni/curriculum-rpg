@@ -1,7 +1,6 @@
 import { cv } from "./cv";
-import type { Language, Text } from "./language";
+import type { Language } from "./language";
 
-const contactHeading: Text = { es: "Contacto", en: "Contact" };
 const otherLanguage = {
   es: { language: "en", name: "English" },
   en: { language: "es", name: "Español" },
@@ -22,18 +21,20 @@ export function Page({ language, onChangeLanguage }: Props) {
           <h1>{cv.name}</h1>
           <p>{cv.profession[language]}</p>
         </div>
-        {onChangeLanguage && (
-          <button
-            type="button"
-            lang={other.language}
-            onClick={() => onChangeLanguage(other.language)}
-          >
-            {other.name}
-          </button>
-        )}
+        <div className="actions">
+          {onChangeLanguage && (
+            <button
+              type="button"
+              lang={other.language}
+              onClick={() => onChangeLanguage(other.language)}
+            >
+              {other.name}
+            </button>
+          )}
+        </div>
       </header>
       <main>
-        <h2>{contactHeading[language]}</h2>
+        <h2>{cv.headings.contact[language]}</h2>
         <ul>
           {cv.contact.map(({ name, shown, address }) => (
             <li key={name}>
